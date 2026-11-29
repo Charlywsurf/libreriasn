@@ -1,0 +1,12 @@
+52 PNG individuales con fondo transparente.
+
+4911: 11 archivos.
+4911_con_tapita: 17 archivos (16 colores y dos acabados blancos).
+3911: 16 archivos.
+9411: 8 archivos.
+
+Cada nombre de archivo identifica el modelo y color. Abra Ver_imagenes.html para verlos y buscarlos. El cuadriculado de las vistas previas representa transparencia y no está en el PNG.
+
+Estos recortes derivan de las fotografías reunidas previamente; la edición de imagen se realizó con la herramienta integrada. Instrucción de edición: extraer solamente el fondo blanco, conservar el producto, los colores, la forma y los logotipos, y entregar un solo sello sobre transparencia real. Las fotos editadas pueden presentar pequeñas variaciones respecto del original.
+
+La carpeta 4911_con_tapita mantiene la agrupación anterior: rojo y coral pastel se muestran con la tapa retirada. El blanco Clásico aparece con marca IDEAL de Trodat. Las variantes publicadas no confirman fabricación ni stock actual.

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101b2b" />
+    <meta name="description" content="Sellos personalizados, impresión y librería. Grabado láser y soluciones Trodat para tu negocio en Buenos Aires." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/estilos.css" />
+    <title>Librería SN | Sellos, impresión y librería</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Librería SN, inicio">
+        <img src="/img/logo_top.png" alt="Librería SN" />
+        <span><strong>Librería SN</strong><small>Sellos · Impresión · Librería</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#proceso">Nuestro proceso</a>
+        <a class="nav-cta" href="#contacto">Cómo llegar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Librería SN · Buenos Aires</span>
+          <h1>Ideas que dejan <em>huella.</em></h1>
+          <p>Sellos personalizados, impresión y artículos de librería. Combinamos oficio, tecnología y atención cercana para resolver lo que necesitás.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#productos">Explorar productos</a>
+            <a class="text-link" href="#contacto">Visitanos en el local</a>
+          </div>
+          <div class="hero-note"><span class="note-mark">SN</span><span><strong>Hecho para tu día a día</strong><small>Soluciones prácticas para profesionales y comercios.</small></span></div>
+        </div>
+        <div class="hero-visual">
+          <img src="/img/01_grabado_laser_1200x300.png" alt="Grabado láser de precisión para sellos" />
+          <div class="visual-caption"><span class="caption-icon">✳</span><span><strong>Precisión en cada detalle</strong><small>Grabado láser y terminaciones cuidadas</small></span></div>
+          <div class="visual-badge"><strong>SN</strong><span>Desde el<br />primer trazo</span></div>
+        </div>
+        <div class="hero-index" aria-hidden="true">01 <span></span> 03</div>
+      </section>
+
+      <section class="trust-row" aria-label="Nuestros diferenciales">
+        <div><span class="trust-icon">✳</span><span><strong>Grabado de precisión</strong><small>Tecnología láser</small></span></div>
+        <div><span class="trust-icon">◈</span><span><strong>Marcas de confianza</strong><small>Productos Trodat</small></span></div>
+        <div><span class="trust-icon">⌂</span><span><strong>Atención cercana</strong><small>Te ayudamos a elegir</small></span></div>
+      </section>
+
+      <section class="section services-section" id="servicios">
+        <div class="section-heading">
+          <div><span class="eyebrow">Lo que hacemos</span><h2>Un lugar para resolverlo todo.</h2></div>
+          <p>Desde un sello de uso diario hasta una impresión especial, encontrá soluciones simples y bien hechas.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card service-featured"><div class="service-number">01</div><span class="service-symbol">✳</span><h3>Sellos personalizados</h3><p>Diseñamos y grabamos sellos automáticos, de bolsillo y de uso profesional.</p><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por el servicio de sellos personalizados." target="_blank" rel="noopener noreferrer" href="https://wa.me/5491162397578">Consultar por WhatsApp</a></article>
+          <article class="service-card"><div class="service-number">02</div><span class="service-symbol">▤</span><h3>Impresión</h3><p>Impresiones para acompañar tus proyectos, tu trabajo y tu negocio.</p><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por el servicio de impresión." target="_blank" rel="noopener noreferrer" href="https://wa.me/5491162397578">Consultar por WhatsApp</a></article>
+          <article class="service-card"><div class="service-number">03</div><span class="service-symbol">✎</span><h3>Librería</h3><p>Artículos esenciales para la oficina, el estudio y las tareas de todos los días.</p><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por artículos de librería." target="_blank" rel="noopener noreferrer" href="https://wa.me/5491162397578">Consultar por WhatsApp</a></article>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="productos">
+        <div class="section catalog-inner">
+          <div class="section-heading catalog-heading">
+            <div><span class="eyebrow">Selección Trodat</span><h2>Encontrá tu próximo sello.</h2></div>
+            <p>Elegí un modelo y explorá algunos de sus colores disponibles.</p>
+          </div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <p class="catalog-footnote">La disponibilidad de modelos y colores puede variar. Consultanos en el local.</p>
+        </div>
+      </section>
+
+      <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-shell">
+          <button class="dialog-close" type="button" aria-label="Cerrar detalle del producto">×</button>
+          <div class="dialog-media"><img id="dialog-image" src="" alt="" /><span class="dialog-category" id="dialog-category"></span></div>
+          <div class="dialog-content">
+            <span class="eyebrow">Detalle del producto</span>
+            <h2 id="dialog-title"></h2>
+            <p class="dialog-description" id="dialog-description"></p>
+            <div class="dialog-variant-section" id="dialog-variant-section"><h3 id="dialog-variant-title">Colores disponibles</h3><div class="dialog-swatches" id="dialog-swatches"></div></div>
+            <p class="dialog-availability">Consultá disponibilidad y opciones en el local.</p>
+            <a class="button button-primary dialog-contact" href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+          </div>
+        </div>
+      </dialog>
+
+      <section class="process-section" id="proceso">
+        <div class="section process-layout">
+          <div class="process-copy"><span class="eyebrow">De la idea al sello</span><h2>Un proceso cuidado, de principio a fin.</h2><p>Preparamos cada trabajo con atención al diseño y a la calidad de impresión para que tu sello esté listo para acompañarte.</p><a class="button button-light" data-whatsapp-message="Hola, quisiera consultar por el servicio de grabado y armado de sellos." href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a></div>
+          <div class="process-steps">
+            <article><span>01</span><div><h3>Grabado láser</h3><p>Definimos el diseño y grabamos la goma con precisión.</p></div><img src="/img/01_grabado_laser_1200x300.png" alt="Detalle del grabado láser" loading="lazy" /></article>
+            <article><span>02</span><div><h3>Preparación</h3><p>Revisamos y preparamos cada pieza antes del montaje.</p></div><img src="/img/02_preparacion_goma_1200x300.png" alt="Preparación de la goma del sello" loading="lazy" /></article>
+            <article><span>03</span><div><h3>Montaje y prueba</h3><p>Armamos el sello y comprobamos una impresión nítida.</p></div><img src="/img/03_montaje_sello_trodat_1200x300.png" alt="Montaje y prueba de un sello Trodat" loading="lazy" /></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <div class="section contact-layout">
+          <div class="contact-copy"><span class="eyebrow">Estamos cerca</span><h2>Pasá por Librería SN.</h2><p>Te esperamos para ayudarte a encontrar el sello, la impresión o el artículo de librería que necesitás.</p><a class="button button-primary" href="https://maps.google.com/?q=-34.66522349141929,-58.36743442974364" target="_blank" rel="noreferrer">Ver ubicación en Google Maps</a><span class="contact-address">Sebnet Oficina · Librería SN<br />Buenos Aires, Argentina</span></div>
+          <div class="map-frame"><iframe title="Ubicación de Librería SN en Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6704.635623385064!2d-58.36743442974364!3d-34.66522349141929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a333b0b70cc267%3A0x11c78cf5de9f0bf7!2sSebnet%20Oficina%20(libreria%20SN)!5e0!3m2!1ses-419!2sar!4v1795471985750!5m2!1ses-419!2sar" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="map-label">Librería SN · Buenos Aires</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="footer-brand" href="#inicio"><img src="/img/logo_top.png" alt="" /><span>Librería SN</span></a><p>Sellos · Impresión · Librería</p><a href="#inicio">Volver al inicio ↑</a><small>© <span id="current-year"></span> Librería SN</small></footer>
+
+    <script>
+      const root = "/img/sellos/Trodat_52_PNG_individuales_transparentes/";
+      const products = [
+        { name: "Trodat 3911", category: "Sello automático", description: "Un sello automático compacto para identificar documentos y acompañar las tareas cotidianas.", folder: "3911", prefix: "Trodat_3911_", colors: ["amarillo", "azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-manzana", "verde-pastel", "violeta-pastel", "violeta"] },
+        { name: "Trodat 4911", category: "Sello automático", description: "Un modelo práctico para uso frecuente, disponible en una variedad de colores.", folder: "4911", prefix: "Trodat_4911_", colors: ["azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
+        { name: "Trodat 4911 con tapita", category: "Sello automático", description: "La versión con tapa del Trodat 4911, pensada para protegerlo y transportarlo.", folder: "4911_con_tapita", prefix: "Trodat_4911_con_tapita_", colors: ["amarillo-fluo", "azul-pastel", "azul", "blanco-negro", "blanco-tampo", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "gris", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
+        { name: "Trodat 9411", category: "Sello de bolsillo", description: "Un formato portátil para llevar tu sello con vos y tenerlo a mano cuando lo necesitás.", folder: "9411", prefix: "Trodat_9411_", colors: ["amarillo", "azul", "fucsia", "naranja", "negro", "plata", "rojo", "verde"] },
+        { name: "Trodat 9511", category: "Sello de bolsillo", description: "Un sello de bolsillo compacto en distintos colores y combinaciones.", folder: "9511", prefix: "Trodat_9511_", colors: ["azul-negro", "azul-pastel", "blanco-negro", "crema-pastel", "fucsia-negro", "negro", "plata-negro", "rojo-negro", "rosa-pastel", "turquesa-fucsia", "verde-amarillo-regional", "verde-azul", "verde-pastel", "violeta-pastel"] },
+        { name: "Sello seco", category: "Terminación en relieve", description: "Una alternativa para marcar papel con un relieve limpio, sin utilizar tinta.", image: "/img/970051.png", colors: [] },
+        { name: "Bolígrafo sello", category: "Dos funciones, un formato", description: "Un bolígrafo que integra un sello en un formato fácil de llevar.", image: "/img/boligrafo/18259_base.jpg", extraImages: ["/img/boligrafo/36741_base.jpg", "/img/boligrafo/860748_base.jpg"], colors: [] }
+      ];
+      const label = (text) => text.replaceAll("-", " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
+      const whatsappUrl = (message) => `https://wa.me/5491162397578?text=${encodeURIComponent(message)}`;
+      document.querySelectorAll("[data-whatsapp-message]").forEach((link) => {
+        link.href = whatsappUrl(link.dataset.whatsappMessage);
+      });
+      const grid = document.querySelector("#product-grid");
+      products.forEach((product, index) => {
+        const images = product.colors.length ? product.colors.map((color) => `${root}${product.folder}/${product.prefix}${color}.png`) : [product.image, ...(product.extraImages || [])];
+        const card = document.createElement("article");
+        card.className = "product-card";
+        card.dataset.productIndex = index;
+        card.innerHTML = `<div class="product-image-wrap"><span class="product-index">0${index + 1}</span><img class="product-image" src="${images[0]}" alt="${product.name}${product.colors.length ? ` color ${label(product.colors[0])}` : ""}" loading="lazy" /><span class="product-category">${product.category}</span></div><div class="product-info"><h3>${product.name}</h3><p>${product.colors.length ? `${product.colors.length} opciones de color` : "Consultá variantes en el local"}</p>${product.colors.length ? `<div class="swatches" aria-label="Colores disponibles">${product.colors.map((color, colorIndex) => `<button class="swatch${colorIndex === 0 ? " is-selected" : ""}" type="button" data-image="${images[colorIndex]}" data-name="${product.name}" data-color="${label(color)}" aria-label="Ver ${label(color)}" aria-pressed="${colorIndex === 0}"><img src="${images[colorIndex]}" alt="" loading="lazy" /></button>`).join("")}</div>` : `<div class="product-note">${product.extraImages ? `${images.length} diseños para elegir` : "Diseño en relieve, sin tinta"}</div>`}<button class="product-link" type="button">Ver detalles <span>↗</span></button></div>`;
+        grid.append(card);
+      });
+      grid.addEventListener("click", (event) => {
+        const swatch = event.target.closest(".swatch");
+        if (swatch) {
+          event.stopPropagation();
+          selectVariant(swatch.dataset.image, swatch.dataset.color, swatch.closest(".product-card"));
+          return;
+        }
+        const card = event.target.closest(".product-card");
+        if (card) openProduct(card);
+      });
+      const dialog = document.querySelector("#product-dialog");
+      const dialogImage = document.querySelector("#dialog-image");
+      const dialogSwatches = document.querySelector("#dialog-swatches");
+      let lastProductTrigger;
+      let activeProductCard;
+      const dialogContact = dialog.querySelector(".dialog-contact");
+      function updateProductWhatsApp(variantName = "") {
+        if (!activeProductCard) return;
+        const product = products[activeProductCard.dataset.productIndex];
+        const variant = variantName ? `, color o diseño ${variantName}` : "";
+        dialogContact.href = whatsappUrl(`Hola, quisiera consultar por ${product.name}${variant}.`);
+      }
+      function selectVariant(imageUrl, variantName, card) {
+        if (card) {
+          const image = card.querySelector(".product-image");
+          image.src = imageUrl;
+          image.alt = `${products[card.dataset.productIndex].name}${variantName ? ` · ${variantName}` : ""}`;
+          card.querySelectorAll(".swatch").forEach((item) => {
+            const selected = item.dataset.image === imageUrl;
+            item.classList.toggle("is-selected", selected);
+            item.setAttribute("aria-pressed", String(selected));
+          });
+        }
+        dialogImage.src = imageUrl;
+        const productName = document.querySelector("#dialog-title").textContent;
+        dialogImage.alt = `${productName}${variantName ? ` · ${variantName}` : ""}`;
+        dialogSwatches.querySelectorAll(".dialog-swatch").forEach((item) => {
+          const selected = item.dataset.image === imageUrl;
+          item.classList.toggle("is-selected", selected);
+          item.setAttribute("aria-pressed", String(selected));
+        });
+        if (dialog.open) updateProductWhatsApp(variantName);
+      }
+      function openProduct(card) {
+        const product = products[card.dataset.productIndex];
+        const images = product.colors.length ? product.colors.map((color) => `${root}${product.folder}/${product.prefix}${color}.png`) : [product.image, ...(product.extraImages || [])];
+        const selectedCardSwatch = card.querySelector(".swatch.is-selected");
+        const selectedImage = selectedCardSwatch?.dataset.image || card.querySelector(".product-image").getAttribute("src");
+        const selectedVariant = selectedCardSwatch?.dataset.color || "";
+        lastProductTrigger = card.querySelector(".product-link");
+        activeProductCard = card;
+        document.querySelector("#dialog-title").textContent = product.name;
+        document.querySelector("#dialog-category").textContent = product.category;
+        document.querySelector("#dialog-description").textContent = product.description;
+        const variantSection = document.querySelector("#dialog-variant-section");
+        const variantTitle = document.querySelector("#dialog-variant-title");
+        variantSection.hidden = images.length < 2;
+        variantTitle.textContent = product.colors.length ? "Colores disponibles" : "Diseños disponibles";
+        dialogSwatches.innerHTML = images.map((image, imageIndex) => {
+          const name = product.colors[imageIndex] ? label(product.colors[imageIndex]) : `Diseño ${imageIndex + 1}`;
+          const selected = image === selectedImage;
+          return `<button class="dialog-swatch${selected ? " is-selected" : ""}" type="button" data-image="${image}" data-color="${name}" aria-pressed="${selected}" aria-label="${name}"><img src="${image}" alt="" loading="lazy" /><span>${name}</span></button>`;
+        }).join("");
+        selectVariant(selectedImage, selectedVariant, card);
+        updateProductWhatsApp(selectedVariant);
+        dialog.showModal();
+      }
+      dialogSwatches.addEventListener("click", (event) => {
+        const option = event.target.closest(".dialog-swatch");
+        if (option) selectVariant(option.dataset.image, option.dataset.color, activeProductCard);
+      });
+      dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("close", () => lastProductTrigger?.focus());
+      document.querySelector("#current-year").textContent = new Date().getFullYear();
+      const menuToggle = document.querySelector(".menu-toggle");
+      const nav = document.querySelector(".main-nav");
+      menuToggle.addEventListener("click", () => {
+        const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!expanded));
+        nav.classList.toggle("is-open", !expanded);
+      });
+      nav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          nav.classList.remove("is-open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>
