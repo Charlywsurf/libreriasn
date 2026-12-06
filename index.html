@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#101b2b" />
     <meta name="description" content="Sellos personalizados, impresión y librería. Grabado láser y soluciones Trodat para tu negocio en Buenos Aires." />
+    <link rel="icon" type="image/png" href="/img/logo_top.png" />
+    <link rel="apple-touch-icon" href="/img/logo_top.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/estilos.css" />
+    <link rel="stylesheet" href="/estilos/estilos.css" />
     <title>Librería SN | Sellos, impresión y librería</title>
   </head>
   <body>
@@ -21,6 +23,7 @@
       <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#productos">Productos</a>
+        <a href="#bolsas-kraft">Para emprendedores</a>
         <a href="#proceso">Nuestro proceso</a>
         <a class="nav-cta" href="#contacto">Cómo llegar</a>
       </nav>
@@ -64,6 +67,21 @@
         </div>
       </section>
 
+      <section class="kraft-section" id="bolsas-kraft">
+        <div class="section kraft-inner">
+          <div class="section-heading">
+            <div><span class="eyebrow">Para emprendedores</span><h2>Tu marca, también en bolsas kraft.</h2></div>
+            <p>Sellos grandes personalizados para dar identidad a tus empaques. Consultanos por tamaños para bolsas chicas, medianas y grandes.</p>
+          </div>
+          <div class="kraft-grid">
+            <article class="kraft-card"><img src="/img/bolsas-kraft/bolsa-chica.jpg" alt="Bolsa kraft chica con una impresión de sello negro personalizado" loading="lazy" /><div><span>01 · Bolsa chica</span><h3>Un detalle que se nota</h3><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por un sello grande para bolsas kraft chicas." href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a></div></article>
+            <article class="kraft-card"><img src="/img/bolsas-kraft/bolsa-mediana.jpg" alt="Bolsa kraft mediana con diseño estampado en negro" loading="lazy" /><div><span>02 · Bolsa mediana</span><h3>Tu identidad en cada entrega</h3><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por un sello grande para bolsas kraft medianas." href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a></div></article>
+            <article class="kraft-card"><img src="/img/bolsas-kraft/bolsa-grande.jpg" alt="Bolsa kraft grande con impresión de sello artesanal en negro" loading="lazy" /><div><span>03 · Bolsa grande</span><h3>Más espacio para tu marca</h3><a class="whatsapp-link" data-whatsapp-message="Hola, quisiera consultar por un sello grande para bolsas kraft grandes." href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a></div></article>
+          </div>
+          <p class="kraft-note">Imágenes ilustrativas. Consultanos para definir el diseño y la medida adecuada para tu bolsa.</p>
+        </div>
+      </section>
+
       <section class="catalog-section" id="productos">
         <div class="section catalog-inner">
           <div class="section-heading catalog-heading">
@@ -83,7 +101,11 @@
             <span class="eyebrow">Detalle del producto</span>
             <h2 id="dialog-title"></h2>
             <p class="dialog-description" id="dialog-description"></p>
+            <ul class="dialog-specs" id="dialog-specs" hidden></ul>
             <div class="dialog-variant-section" id="dialog-variant-section"><h3 id="dialog-variant-title">Colores disponibles</h3><div class="dialog-swatches" id="dialog-swatches"></div></div>
+            <label class="dialog-text-field" for="dialog-required-text">Texto requerido
+              <textarea id="dialog-required-text" rows="3" required placeholder="Escribí aquí el texto que querés incluir en el sello"></textarea>
+            </label>
             <p class="dialog-availability">Consultá disponibilidad y opciones en el local.</p>
             <a class="button button-primary dialog-contact" href="https://wa.me/5491162397578" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
           </div>
@@ -114,11 +136,14 @@
     <script>
       const root = "/img/sellos/Trodat_52_PNG_individuales_transparentes/";
       const products = [
-        { name: "Trodat 3911", category: "Sello automático", description: "Un sello automático compacto para identificar documentos y acompañar las tareas cotidianas.", folder: "3911", prefix: "Trodat_3911_", colors: ["amarillo", "azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-manzana", "verde-pastel", "violeta-pastel", "violeta"] },
-        { name: "Trodat 4911", category: "Sello automático", description: "Un modelo práctico para uso frecuente, disponible en una variedad de colores.", folder: "4911", prefix: "Trodat_4911_", colors: ["azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
-        { name: "Trodat 4911 con tapita", category: "Sello automático", description: "La versión con tapa del Trodat 4911, pensada para protegerlo y transportarlo.", folder: "4911_con_tapita", prefix: "Trodat_4911_con_tapita_", colors: ["amarillo-fluo", "azul-pastel", "azul", "blanco-negro", "blanco-tampo", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "gris", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
-        { name: "Trodat 9411", category: "Sello de bolsillo", description: "Un formato portátil para llevar tu sello con vos y tenerlo a mano cuando lo necesitás.", folder: "9411", prefix: "Trodat_9411_", colors: ["amarillo", "azul", "fucsia", "naranja", "negro", "plata", "rojo", "verde"] },
-        { name: "Trodat 9511", category: "Sello de bolsillo", description: "Un sello de bolsillo compacto en distintos colores y combinaciones.", folder: "9511", prefix: "Trodat_9511_", colors: ["azul-negro", "azul-pastel", "blanco-negro", "crema-pastel", "fucsia-negro", "negro", "plata-negro", "rojo-negro", "rosa-pastel", "turquesa-fucsia", "verde-amarillo-regional", "verde-azul", "verde-pastel", "violeta-pastel"] },
+        { name: "Trodat 3911", category: "Sello automático", description: "Un sello automático compacto para identificar documentos y acompañar las tareas cotidianas.", measure: "Medida: 36x13mm", folder: "3911", prefix: "Trodat_3911_", colors: ["amarillo", "azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-manzana", "verde-pastel", "violeta-pastel", "violeta"] },
+        { name: "Trodat 3912", category: "Sello automático grande", description: "Sello automático para impresiones amplias, útil para datos, identificación comercial y diseños personalizados.", measure: "3912 medida 47x18mm", color: "Negro", image: "https://www.trodat.net/image_interface/b2c_website_-_live_-_19806_medium.jpg/10331dcbcafe56ea1f4be57f63c06ff8", colors: [] },
+        { name: "Trodat 3913", category: "Sello automático grande", description: "Sello automático de formato rectangular para composiciones amplias y personalizadas.", measure: "3913 medida 58x22mm", color: "Negro", image: "https://www.trodat.net/image_interface/b2c_website_-_live_-_19799_medium.jpg/30eef00a4d6d547e2f92d2bd379a0bb8", colors: [] },
+        { name: "Trodat 3915", category: "Sello automático grande", description: "Sello automático de gran formato para marcas, información comercial y diseños personalizados.", measure: "3915 medida 70x25 mm", color: "Negro", image: "https://www.trodat.net/image_interface/b2c_website_-_live_-_19836_medium.jpg/f0aee633d0cfd55fe2d655f022e63620", colors: [] },
+        { name: "Trodat 4911", category: "Sello automático", description: "Un modelo práctico para uso frecuente, disponible en una variedad de colores.", measure: "Medida: 36x13mm", folder: "4911", prefix: "Trodat_4911_", colors: ["azul-pastel", "azul", "blanco", "coral-pastel", "crema-pastel", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
+        { name: "Trodat 4911 con tapita", category: "Sello automático", description: "La versión con tapa del Trodat 4911, pensada para protegerlo y transportarlo.", measure: "Medida: 36x13mm", folder: "4911_con_tapita", prefix: "Trodat_4911_con_tapita_", colors: ["amarillo-fluo", "azul-pastel", "azul", "blanco-negro", "blanco-tampo", "coral-pastel", "crema-pastel", "fucsia-fluo", "fucsia", "gris", "naranja-fluo", "negro", "rojo", "rosa-pastel", "verde-pastel", "verde", "violeta-pastel"] },
+        { name: "Trodat 9411", category: "Sello de bolsillo", description: "Un formato portátil para llevar tu sello con vos y tenerlo a mano cuando lo necesitás.", measure: "Medida: 36x13mm", folder: "9411", prefix: "Trodat_9411_", colors: ["amarillo", "azul", "fucsia", "naranja", "negro", "plata", "rojo", "verde"] },
+        { name: "Trodat 9511", category: "Sello de bolsillo", description: "Un sello de bolsillo compacto en distintos colores y combinaciones.", measure: "Medida: 36x13mm", folder: "9511", prefix: "Trodat_9511_", colors: ["azul-negro", "azul-pastel", "blanco-negro", "crema-pastel", "fucsia-negro", "negro", "plata-negro", "rojo-negro", "rosa-pastel", "turquesa-fucsia", "verde-amarillo-regional", "verde-azul", "verde-pastel", "violeta-pastel"] },
         { name: "Sello seco", category: "Terminación en relieve", description: "Una alternativa para marcar papel con un relieve limpio, sin utilizar tinta.", image: "/img/970051.png", colors: [] },
         { name: "Bolígrafo sello", category: "Dos funciones, un formato", description: "Un bolígrafo que integra un sello en un formato fácil de llevar.", image: "/img/boligrafo/18259_base.jpg", extraImages: ["/img/boligrafo/36741_base.jpg", "/img/boligrafo/860748_base.jpg"], colors: [] }
       ];
@@ -133,7 +158,7 @@
         const card = document.createElement("article");
         card.className = "product-card";
         card.dataset.productIndex = index;
-        card.innerHTML = `<div class="product-image-wrap"><span class="product-index">0${index + 1}</span><img class="product-image" src="${images[0]}" alt="${product.name}${product.colors.length ? ` color ${label(product.colors[0])}` : ""}" loading="lazy" /><span class="product-category">${product.category}</span></div><div class="product-info"><h3>${product.name}</h3><p>${product.colors.length ? `${product.colors.length} opciones de color` : "Consultá variantes en el local"}</p>${product.colors.length ? `<div class="swatches" aria-label="Colores disponibles">${product.colors.map((color, colorIndex) => `<button class="swatch${colorIndex === 0 ? " is-selected" : ""}" type="button" data-image="${images[colorIndex]}" data-name="${product.name}" data-color="${label(color)}" aria-label="Ver ${label(color)}" aria-pressed="${colorIndex === 0}"><img src="${images[colorIndex]}" alt="" loading="lazy" /></button>`).join("")}</div>` : `<div class="product-note">${product.extraImages ? `${images.length} diseños para elegir` : "Diseño en relieve, sin tinta"}</div>`}<button class="product-link" type="button">Ver detalles <span>↗</span></button></div>`;
+        card.innerHTML = `<div class="product-image-wrap"><span class="product-index">${String(index + 1).padStart(2, "0")}</span><img class="product-image" src="${images[0]}" alt="${product.name}${product.colors.length ? ` color ${label(product.colors[0])}` : product.color ? ` variedad ${product.color}` : ""}" loading="lazy" /><span class="product-category">${product.category}</span></div><div class="product-info"><h3>${product.name}</h3>${product.measure ? `<p class="product-measure">${product.measure}</p>` : ""}${product.color ? `<p class="product-color">Variedad: ${product.color}</p>` : ""}<p>${product.colors.length ? `${product.colors.length} opciones de color` : product.color ? "Presentación en color negro" : "Consultá variantes en el local"}</p>${product.colors.length ? `<div class="swatches" aria-label="Colores disponibles">${product.colors.map((color, colorIndex) => `<button class="swatch${colorIndex === 0 ? " is-selected" : ""}" type="button" data-image="${images[colorIndex]}" data-name="${product.name}" data-color="${label(color)}" aria-label="Ver ${label(color)}" aria-pressed="${colorIndex === 0}"><img src="${images[colorIndex]}" alt="" loading="lazy" /></button>`).join("")}</div>` : product.color ? "" : `<div class="product-note">${product.variantLabels ? "Opciones para varios tamaños de bolsa" : product.extraImages ? `${images.length} diseños para elegir` : "Diseño en relieve, sin tinta"}</div>`}<button class="product-link" type="button">Ver detalles <span>↗</span></button></div>`;
         grid.append(card);
       });
       grid.addEventListener("click", (event) => {
@@ -149,14 +174,19 @@
       const dialog = document.querySelector("#product-dialog");
       const dialogImage = document.querySelector("#dialog-image");
       const dialogSwatches = document.querySelector("#dialog-swatches");
+      const dialogText = document.querySelector("#dialog-required-text");
+      const dialogSpecs = document.querySelector("#dialog-specs");
       let lastProductTrigger;
       let activeProductCard;
+      let activeVariantName = "";
       const dialogContact = dialog.querySelector(".dialog-contact");
-      function updateProductWhatsApp(variantName = "") {
+      function updateProductWhatsApp(variantName = activeVariantName) {
         if (!activeProductCard) return;
         const product = products[activeProductCard.dataset.productIndex];
-        const variant = variantName ? `, color o diseño ${variantName}` : "";
-        dialogContact.href = whatsappUrl(`Hola, quisiera consultar por ${product.name}${variant}.`);
+        const variant = variantName ? `, color o diseño ${variantName}` : product.color ? `, variedad ${product.color}` : "";
+        const requestedText = dialogText.value.trim();
+        const requestedTextPart = requestedText ? ` Texto requerido: ${requestedText}.` : "";
+        dialogContact.href = whatsappUrl(`Hola, quisiera consultar por ${product.name}${variant}.${requestedTextPart}`);
       }
       function selectVariant(imageUrl, variantName, card) {
         if (card) {
@@ -177,7 +207,10 @@
           item.classList.toggle("is-selected", selected);
           item.setAttribute("aria-pressed", String(selected));
         });
-        if (dialog.open) updateProductWhatsApp(variantName);
+        if (dialog.open) {
+          activeVariantName = variantName;
+          updateProductWhatsApp();
+        }
       }
       function openProduct(card) {
         const product = products[card.dataset.productIndex];
@@ -187,9 +220,15 @@
         const selectedVariant = selectedCardSwatch?.dataset.color || "";
         lastProductTrigger = card.querySelector(".product-link");
         activeProductCard = card;
+        activeVariantName = selectedVariant;
+        dialogText.value = "";
+        dialogText.setCustomValidity("");
         document.querySelector("#dialog-title").textContent = product.name;
         document.querySelector("#dialog-category").textContent = product.category;
         document.querySelector("#dialog-description").textContent = product.description;
+        const details = [product.measure, product.color ? `Variedad: ${product.color}` : ""].filter(Boolean);
+        dialogSpecs.innerHTML = details.map((detail) => `<li>${detail}</li>`).join("");
+        dialogSpecs.hidden = details.length === 0;
         const variantSection = document.querySelector("#dialog-variant-section");
         const variantTitle = document.querySelector("#dialog-variant-title");
         variantSection.hidden = images.length < 2;
@@ -203,6 +242,20 @@
         updateProductWhatsApp(selectedVariant);
         dialog.showModal();
       }
+      dialogText.addEventListener("input", () => {
+        dialogText.setCustomValidity("");
+        updateProductWhatsApp();
+      });
+      dialogContact.addEventListener("click", (event) => {
+        if (!dialogText.value.trim()) {
+          event.preventDefault();
+          dialogText.setCustomValidity("Escribí el texto que necesitás para continuar con la consulta.");
+          dialogText.reportValidity();
+          dialogText.focus();
+          return;
+        }
+        updateProductWhatsApp();
+      });
       dialogSwatches.addEventListener("click", (event) => {
         const option = event.target.closest(".dialog-swatch");
         if (option) selectVariant(option.dataset.image, option.dataset.color, activeProductCard);

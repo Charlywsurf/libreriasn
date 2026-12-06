@@ -93,6 +93,18 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .service-card p { min-height: 47px; margin-bottom: 17px; color: var(--muted); font-size: 13px; line-height: 1.65; }
 .service-card a { display: inline-flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; }
 .service-card a span { color: var(--orange-dark); }
+.service-card .whatsapp-link, .kraft-card .whatsapp-link { color: #16834b; font-size: 12px; font-weight: 700; }
+.service-card .whatsapp-link:hover, .kraft-card .whatsapp-link:hover { color: #0e6036; text-decoration: underline; text-underline-offset: 3px; }
+
+.kraft-section { border-top: 1px solid #edf0f3; border-bottom: 1px solid #e9edf1; background: #fbf9f5; }
+.kraft-inner { padding-top: 82px; padding-bottom: 76px; }
+.kraft-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.kraft-card { overflow: hidden; border: 1px solid #e7e1d8; border-radius: 9px; background: #fff; box-shadow: 0 5px 18px rgba(50, 39, 25, .05); }
+.kraft-card > img { width: 100%; height: 235px; object-fit: cover; }
+.kraft-card > div { padding: 19px 21px 22px; }
+.kraft-card > div > span { color: #89785e; font-size: 10px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.kraft-card h3 { margin: 7px 0 14px; font-size: 16px; letter-spacing: -.03em; }
+.kraft-note { margin: 16px 0 0; color: #7a7d80; font-size: 11px; }
 
 .catalog-section { background: var(--paper); border-top: 1px solid #edf0f3; border-bottom: 1px solid #e9edf1; }
 .catalog-inner { padding-top: 84px; padding-bottom: 78px; }
@@ -108,6 +120,8 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .product-info { padding: 17px 17px 15px; }
 .product-info h3 { margin: 0 0 3px; font-size: 15px; line-height: 1.35; letter-spacing: -.035em; }
 .product-info > p { margin: 0; color: var(--muted); font-size: 11px; }
+.product-info > p.product-measure { margin: 5px 0 2px; color: #38495c; font-size: 11px; font-weight: 700; }
+.product-info > p.product-color { margin: 0 0 2px; color: #38495c; font-size: 11px; font-weight: 700; }
 .swatches { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; padding: 13px 1px 4px; scrollbar-width: thin; scrollbar-color: #d8dde4 transparent; }
 .swatch { flex: 0 0 25px; width: 25px; height: 25px; padding: 0; border: 1px solid #e4e7eb; border-radius: 50%; background: #f6f7f8; overflow: hidden; cursor: pointer; transition: transform .15s ease, border-color .15s ease; }
 .swatch img { width: 100%; height: 100%; object-fit: contain; }
@@ -130,6 +144,10 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .dialog-content { align-self: center; padding: 50px 40px 40px; }
 .dialog-content h2 { margin: 13px 0 12px; font-size: clamp(27px, 3.2vw, 37px); line-height: 1.15; letter-spacing: -.05em; }
 .dialog-description { max-width: 360px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.dialog-specs { margin: 14px 0 0; padding: 0; list-style: none; }
+.dialog-specs li { position: relative; padding-left: 17px; color: #38495c; font-size: 13px; font-weight: 700; }
+.dialog-specs li::before { content: ""; position: absolute; top: .65em; left: 1px; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); }
+.dialog-specs[hidden] { display: none; }
 .dialog-variant-section { margin-top: 27px; }
 .dialog-variant-section[hidden] { display: none; }
 .dialog-variant-section h3 { margin: 0 0 12px; font-size: 12px; letter-spacing: .01em; }
@@ -139,6 +157,10 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .dialog-swatch span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dialog-swatch:hover { border-color: #b8c1cb; }
 .dialog-swatch.is-selected { border: 2px solid var(--orange-dark); background: #fff9ed; }
+.dialog-text-field { display: grid; gap: 7px; margin-top: 22px; color: var(--ink); font-size: 12px; font-weight: 700; }
+.dialog-text-field textarea { width: 100%; min-height: 78px; padding: 10px 12px; border: 1px solid #dce2e8; border-radius: 6px; color: var(--ink); background: #fff; font: 400 13px/1.5 "DM Sans", Arial, sans-serif; resize: vertical; }
+.dialog-text-field textarea::placeholder { color: #929daa; }
+.dialog-text-field textarea:focus { border-color: var(--orange-dark); outline: 3px solid rgba(244,165,28,.18); }
 .dialog-availability { margin: 18px 0 15px; color: #7c8794; font-size: 11px; }
 .dialog-contact { min-height: 44px; }
 
@@ -178,6 +200,8 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .hero { gap: 35px; }
   .hero-visual { height: 290px; }
   .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kraft-grid { gap: 12px; }
+  .kraft-card > img { height: 190px; }
   .dialog-shell { min-height: 440px; }
   .dialog-media, .dialog-media img { min-height: 440px; }
   .dialog-content { padding: 45px 28px 30px; }
@@ -208,11 +232,16 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .trust-row { padding: 18px 24px; grid-template-columns: 1fr; gap: 15px; }
   .trust-row > div { justify-content: flex-start; }
   .section { width: min(100% - 44px, 560px); }
-  .services-section, .catalog-inner, .process-layout, .contact-layout { padding-top: 65px; padding-bottom: 65px; }
+  .services-section, .catalog-inner, .process-layout, .contact-layout, .kraft-inner { padding-top: 65px; padding-bottom: 65px; }
   .section-heading { display: block; margin-bottom: 27px; }
   .section-heading h2, .process-copy h2, .contact-copy h2 { font-size: clamp(30px, 8vw, 38px); }
   .section-heading > p { margin: 14px 0 0; }
   .service-grid { grid-template-columns: 1fr; gap: 12px; }
+  .kraft-grid { grid-template-columns: 1fr; gap: 13px; }
+  .kraft-card { display: grid; grid-template-columns: 42% 1fr; }
+  .kraft-card > img { height: 100%; min-height: 176px; object-fit: cover; }
+  .kraft-card > div { padding: 17px 15px; align-self: center; }
+  .kraft-card h3 { font-size: 15px; }
   .service-card { min-height: 0; padding: 22px; }
   .service-card p { min-height: 0; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
@@ -229,6 +258,7 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .dialog-content { padding: 25px 22px 24px; }
   .dialog-content h2 { max-width: calc(100% - 20px); font-size: 28px; }
   .dialog-variant-section { margin-top: 20px; }
+  .dialog-text-field { margin-top: 17px; }
   .dialog-swatches { max-height: 114px; }
   .dialog-availability { margin: 13px 0; }
   .process-layout { grid-template-columns: 1fr; gap: 34px; }
@@ -247,6 +277,8 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 13px; }
   .section { width: calc(100% - 36px); }
   .product-grid { grid-template-columns: 1fr; }
+  .kraft-card { grid-template-columns: 1fr; }
+  .kraft-card > img { height: 230px; }
   .product-image-wrap { height: 220px; }
 }
 @media (prefers-reduced-motion: reduce) {

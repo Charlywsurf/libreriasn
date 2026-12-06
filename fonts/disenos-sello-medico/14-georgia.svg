@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36mm" height="13mm" viewBox="0 0 360 130" role="img" aria-label="Sello médico Dr. Rene Favaloro">
+  <rect x="5" y="5" width="350" height="120" rx="1" fill="none" stroke="#111" stroke-width="2.2"/>
+  <g fill="#111" text-anchor="middle">
+    <text x="180" y="38" font-family="Georgia" font-size="27" font-weight="700" font-style="italic">Dr. Rene Favaloro</text>
+    <text x="180" y="74" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400">Medico Cirujano</text>
+    <text x="180" y="107" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">M.N 123456 - M.P 98765</text>
+  </g>
+</svg>
