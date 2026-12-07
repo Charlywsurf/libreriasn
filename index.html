@@ -85,10 +85,10 @@
       <section class="catalog-section" id="productos">
         <div class="section catalog-inner">
           <div class="section-heading catalog-heading">
-            <div><span class="eyebrow">Selección Trodat</span><h2>Encontrá tu próximo sello.</h2></div>
-            <p>Elegí un modelo y explorá algunos de sus colores disponibles.</p>
+            <div><span class="eyebrow">Nuestro catálogo</span><h2>Encontrá tu próximo sello.</h2></div>
+            <p>Explorá las líneas y productos. En los modelos disponibles, podés elegir entre distintos colores.</p>
           </div>
-          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <div class="product-groups" id="product-groups" aria-live="polite"></div>
           <p class="catalog-footnote">La disponibilidad de modelos y colores puede variar. Consultanos en el local.</p>
         </div>
       </section>
@@ -152,14 +152,36 @@
       document.querySelectorAll("[data-whatsapp-message]").forEach((link) => {
         link.href = whatsappUrl(link.dataset.whatsappMessage);
       });
-      const grid = document.querySelector("#product-grid");
-      products.forEach((product, index) => {
-        const images = product.colors.length ? product.colors.map((color) => `${root}${product.folder}/${product.prefix}${color}.png`) : [product.image, ...(product.extraImages || [])];
-        const card = document.createElement("article");
-        card.className = "product-card";
-        card.dataset.productIndex = index;
-        card.innerHTML = `<div class="product-image-wrap"><span class="product-index">${String(index + 1).padStart(2, "0")}</span><img class="product-image" src="${images[0]}" alt="${product.name}${product.colors.length ? ` color ${label(product.colors[0])}` : product.color ? ` variedad ${product.color}` : ""}" loading="lazy" /><span class="product-category">${product.category}</span></div><div class="product-info"><h3>${product.name}</h3>${product.measure ? `<p class="product-measure">${product.measure}</p>` : ""}${product.color ? `<p class="product-color">Variedad: ${product.color}</p>` : ""}<p>${product.colors.length ? `${product.colors.length} opciones de color` : product.color ? "Presentación en color negro" : "Consultá variantes en el local"}</p>${product.colors.length ? `<div class="swatches" aria-label="Colores disponibles">${product.colors.map((color, colorIndex) => `<button class="swatch${colorIndex === 0 ? " is-selected" : ""}" type="button" data-image="${images[colorIndex]}" data-name="${product.name}" data-color="${label(color)}" aria-label="Ver ${label(color)}" aria-pressed="${colorIndex === 0}"><img src="${images[colorIndex]}" alt="" loading="lazy" /></button>`).join("")}</div>` : product.color ? "" : `<div class="product-note">${product.variantLabels ? "Opciones para varios tamaños de bolsa" : product.extraImages ? `${images.length} diseños para elegir` : "Diseño en relieve, sin tinta"}</div>`}<button class="product-link" type="button">Ver detalles <span>↗</span></button></div>`;
-        grid.append(card);
+      const lineByProduct = {
+        "Trodat 3911": "Línea Eco",
+        "Trodat 3912": "Línea Eco",
+        "Trodat 3913": "Línea Eco",
+        "Trodat 3915": "Línea Eco",
+        "Trodat 4911": "Línea Heavy",
+        "Trodat 4911 con tapita": "Línea Heavy",
+        "Trodat 9411": "Línea Pocket",
+        "Trodat 9511": "Línea Pocket",
+        "Sello seco": "Grabado y relieve",
+        "Bolígrafo sello": "Bolígrafos"
+      };
+      products.forEach((product) => { product.line = lineByProduct[product.name]; });
+      const grid = document.querySelector("#product-groups");
+      const lineOrder = ["Línea Eco", "Línea Heavy", "Línea Pocket", "Grabado y relieve", "Bolígrafos"];
+      lineOrder.forEach((lineName) => {
+        const groupedProducts = products.map((product, index) => ({ product, index })).filter(({ product }) => product.line === lineName);
+        const group = document.createElement("section");
+        group.className = "product-group";
+        group.innerHTML = `<div class="product-group-heading"><h3>${lineName}</h3><span>${groupedProducts.length} ${groupedProducts.length === 1 ? "producto" : "productos"}</span></div><div class="product-grid"></div>`;
+        const productGrid = group.querySelector(".product-grid");
+        groupedProducts.forEach(({ product, index }) => {
+          const images = product.colors.length ? product.colors.map((color) => `${root}${product.folder}/${product.prefix}${color}.png`) : [product.image, ...(product.extraImages || [])];
+          const card = document.createElement("article");
+          card.className = "product-card";
+          card.dataset.productIndex = index;
+          card.innerHTML = `<div class="product-image-wrap"><span class="product-index">${String(index + 1).padStart(2, "0")}</span><img class="product-image" src="${images[0]}" alt="${product.name}${product.colors.length ? ` color ${label(product.colors[0])}` : product.color ? ` variedad ${product.color}` : ""}" loading="lazy" /><span class="product-category">${product.category}</span></div><div class="product-info"><h3>${product.name}</h3>${product.measure ? `<p class="product-measure">${product.measure}</p>` : ""}${product.color ? `<p class="product-color">Variedad: ${product.color}</p>` : ""}<p>${product.colors.length ? `${product.colors.length} opciones de color` : product.color ? "Presentación en color negro" : "Consultá variantes en el local"}</p>${product.colors.length ? `<div class="swatches" aria-label="Colores disponibles">${product.colors.map((color, colorIndex) => `<button class="swatch${colorIndex === 0 ? " is-selected" : ""}" type="button" data-image="${images[colorIndex]}" data-name="${product.name}" data-color="${label(color)}" aria-label="Ver ${label(color)}" aria-pressed="${colorIndex === 0}"><img src="${images[colorIndex]}" alt="" loading="lazy" /></button>`).join("")}</div>` : product.color ? "" : `<div class="product-note">${product.variantLabels ? "Opciones para varios tamaños de bolsa" : product.extraImages ? `${images.length} diseños para elegir` : "Diseño en relieve, sin tinta"}</div>`}<button class="product-link" type="button">Ver detalles <span>↗</span></button></div>`;
+          productGrid.append(card);
+        });
+        grid.append(group);
       });
       grid.addEventListener("click", (event) => {
         const swatch = event.target.closest(".swatch");

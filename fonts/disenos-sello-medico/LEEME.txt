@@ -1,8 +1,8 @@
-45 diseños de sello médico
+Catálogo depurado: 18 diseños de sello médico
 
-- Abrir index.html para ver las 45 opciones en pantalla o imprimir la hoja.
+- Abrir index.html para ver las opciones o imprimir la hoja.
 - Cada SVG individual mide exactamente 36 × 13 mm.
-- El número y el nombre de la fuente aparecen solo debajo de cada sello en index.html.
-- Las opciones 31–45 son tipografías cursivas manuscritas y cargan desde Google Fonts al abrir index.html con conexión a Internet.
-- Las líneas 2 y 3 usan Arial.
-- En SVG individuales, la fuente web también se solicita en línea; sin Internet o si no está disponible, el visor puede sustituirla por una alternativa cursiva.
+- Se retiraron fuentes redundantes para dejar estilos más diferenciados.
+- La primera línea cambia de fuente en cada diseño; las líneas 2 y 3 usan Arial.
+- El número y el nombre de la fuente aparecen debajo de cada sello en la vista general.
+- Las familias cursivas cargan desde Google Fonts y requieren conexión a Internet para su aspecto original.

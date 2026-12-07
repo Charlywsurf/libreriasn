@@ -110,6 +110,10 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .catalog-inner { padding-top: 84px; padding-bottom: 78px; }
 .catalog-heading { margin-bottom: 33px; }
 .catalog-heading > p { max-width: 310px; }
+.product-groups { display: grid; gap: 34px; }
+.product-group-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; padding-bottom: 11px; border-bottom: 1px solid #dfe4ea; }
+.product-group-heading h3 { margin: 0; color: var(--ink); font-size: 19px; font-weight: 800; letter-spacing: -.04em; }
+.product-group-heading span { color: #7d8896; font-size: 11px; font-weight: 600; }
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; }
 .product-card { overflow: hidden; border: 1px solid #e5e9ee; border-radius: 9px; background: var(--white); box-shadow: 0 4px 13px rgba(25,39,56,.025); cursor: pointer; }
 .product-image-wrap { height: 208px; position: relative; display: grid; place-items: center; overflow: hidden; background: #fafbfc; border-bottom: 1px solid #edf0f2; }
