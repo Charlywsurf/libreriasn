@@ -116,9 +116,8 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
 .product-group-heading span { color: #7d8896; font-size: 11px; font-weight: 600; }
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; }
 .product-card { overflow: hidden; border: 1px solid #e5e9ee; border-radius: 9px; background: var(--white); box-shadow: 0 4px 13px rgba(25,39,56,.025); cursor: pointer; }
-.product-image-wrap { height: 208px; position: relative; display: grid; place-items: center; overflow: hidden; background: #fafbfc; border-bottom: 1px solid #edf0f2; }
-.product-image { width: 100%; height: 100%; padding: 18px; object-fit: contain; transition: transform .25s ease; }
-.product-card:hover .product-image { transform: scale(1.035); }
+.product-image-wrap { width: 100%; height: auto; aspect-ratio: 1 / 1; position: relative; display: grid; place-items: center; overflow: hidden; background: #fafbfc; border-bottom: 1px solid #edf0f2; }
+.product-image { width: 100%; height: 100%; padding: 18px; object-fit: contain; }
 .product-index { position: absolute; top: 13px; left: 14px; z-index: 1; color: #8c97a4; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
 .product-category { position: absolute; bottom: 12px; left: 12px; z-index: 1; padding: 5px 9px; border-radius: 4px; color: #465365; background: rgba(255,255,255,.92); font-size: 10px; font-weight: 700; box-shadow: 0 2px 7px rgba(0,0,0,.06); }
 .product-info { padding: 17px 17px 15px; }
@@ -249,7 +248,7 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .service-card { min-height: 0; padding: 22px; }
   .service-card p { min-height: 0; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
-  .product-image-wrap { height: 180px; }
+  .product-image-wrap { height: auto; }
   .product-info { padding: 14px 12px 13px; }
   .product-info h3 { font-size: 14px; }
   .swatches { gap: 5px; }
@@ -283,7 +282,7 @@ h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; }
   .product-grid { grid-template-columns: 1fr; }
   .kraft-card { grid-template-columns: 1fr; }
   .kraft-card > img { height: 230px; }
-  .product-image-wrap { height: 220px; }
+  .product-image-wrap { height: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
